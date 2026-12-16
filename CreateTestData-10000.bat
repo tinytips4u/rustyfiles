@@ -1,0 +1,1 @@
+powershell -ExecutionPolicy Bypass -File ".\Create-TestData.ps1"
